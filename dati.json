@@ -1,8 +1,49 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-04T08:06:56.733Z",
+  "exportedAt": "2026-12-04T17:52:14.486Z",
   "homeImg": "https://raw.githubusercontent.com/musicagreca/musica-greca/main/images/Μία%20ακουαρέλα%20του%20Νίκου%20Μάθεση%20Τρελακια.jpg",
   "songs": [
+    {
+      "id": "s_1796406655487",
+      "offsets": {},
+      "executions": [
+        {
+          "who": "Στράτος Παγιουμτζής",
+          "year": "1940",
+          "note": "",
+          "link": "https://www.youtube.com/watch?v=7kA-m8CeVZQ",
+          "vid": true
+        },
+        {
+          "who": "Μιχάλης Γενίντσαρης",
+          "year": "",
+          "note": "",
+          "link": "https://www.youtube.com/watch?v=1BbeeZzv2EI",
+          "vid": false
+        }
+      ],
+      "date": "2026-12-04",
+      "tgr": "Ο Σαρκαφλιάς",
+      "tit": "O Sarkafliás",
+      "alias": "Στα Tρίκαλα στα δυο στενά, Σακαφλιάς / Σακαβλιάς",
+      "at": "Βασίλης Τσιτσάνης",
+      "am": "Βασίλης Τσιτσάνης",
+      "yr": "1939",
+      "ar": "",
+      "lb": "",
+      "gn": "Rembetico",
+      "zona": "",
+      "dr": "",
+      "bal": "Zeibekiko",
+      "balgr": "",
+      "ll": "",
+      "li": "",
+      "ch": "RE          LA           RE            LA      RE\nΣτα Τρίκαλα, στα δυο στενά, σκοτώσανε τον Σακαβλιά\n RE        LA       RE         LA              RE\nΣκοτώσανε τον Σακαβλιά, στα Τρίκαλα, στα δυο στενά\n\nRE          LA           RE            LA      RE\nΤέτοιο ντερβίσικο παιδί το κλαίμε όλοι μας μαζί\n RE        LA       RE         LA              RE\nΤο κλαίμε όλοι μας μαζί τέτοιο ντερβίσικο παιδί\n\nRE          LA           RE            LA      RE\nΔεν τον ξεχνάμε βρε παιδιά, τον φίλο μας τον Σακαβλιά\n RE        LA       RE         LA              RE\nΤον φίλο μας τον Σακαβλιά, δεν τον ξεχνάμε βρε παιδιά",
+      "tr": "O Sarkafliás\n\nSta Tríkala, sta dio stená, skotósane ton Sakavliá\nSkotósane ton Sakavliá, sta Tríkala, sta dio stená\n\nTétio dervísiko pedí to kléme óli mas mazí\nTo kléme óli mas mazí tétio dervísiko pedí\n\nDen ton ksechnáme vre pediá, ton fílo mas ton Sakavliá\nTon fílo mas ton Sakavliá, den ton ksechnáme vre pediá",
+      "ti": "Sarkafliás\n\nA Trikala, nei due stretti¹, hanno ucciso Sakavlias²\nHanno ucciso Sakavlias, a Trikala, nei due stretti\n\nUn ragazzo così, un vero «dervisikos»³, lo piangiamo tutti insieme\nLo piangiamo tutti insieme, un ragazzo così, un vero «dervisikos»\n\nNon lo dimentichiamo, ragazzi⁴, il nostro amico Sakavlias\nIl nostro amico Sakavlias, non lo dimentichiamo, ragazzi\n\nNote\n\nNei due stretti (στα δυο στενά): il luogo esatto non è certo. Secondo una testimonianza sono i due stretti corridoi del cortile del carcere di Trikala, e non due vie della città.\nSakavlias (Σακαβλιάς): figura della malavita ateniese, detto anche «Sakaflias». Secondo la tradizione fu ucciso in carcere a Trikala negli anni Venti. Il nome, la data e le circostanze variano da fonte a fonte.\nΝτερβίσικο (dervísiko): dal «derviscio», in gergo malavitoso indica un uomo fiero e coraggioso, che vive secondo un proprio codice d'onore, fuori dalle convenzioni.\nΒρε παιδιά: esclamazione affettuosa rivolta ai compagni, come «ragazzi, su».",
+      "no": "Un nome quasi senza storia\nSakavlias, detto anche Sakaflias, era un malvivente ateniese del Theseio. Il suo vero nome, secondo una versione, era Charilaos Charalampous, nato intorno al 1899. Il nome e i dati cambiano da fonte a fonte, e nemmeno i ricercatori sono d'accordo. Viveva di piccoli furti e dello sfruttamento della prostituzione di strada. Chi lo ricorda lo descrive come un bell'uomo e molto arrogante, anche se un testimone lo chiama «bravo ragazzo».\n\nLa morte\nNel 1926 fu arrestato, condannato e trasferito nel carcere di Trikala. Secondo la versione più diffusa, durante una partita clandestina diede un calcio al capo dei detenuti, Avlonitsis, che lo minacciò. Pochi giorni dopo lo invitò in un lavatoio, in fondo a un corridoio, con la scusa di una tregua, e lo colpì alle spalle con il manico affilato di una padella. Il movente era il controllo del «vidanio», la quota sul gioco d'azzardo in carcere. La data è il 1927, secondo altre fonti il 1924. Le versioni sul numero di coltellate e sui mandanti sono diverse. La ricercatrice Marula Kliafa non ha trovato nessuna traccia dell'omicidio negli archivi del carcere né nei giornali locali. Si dice che Avlonitsis, dopo la guerra, sia caduto in miseria e si sia buttato sotto un treno.\n\nLa canzone\nNel 1940 Tsitsanis, nato a Trikala, ne fece una canzone, incisa con Stratos Pagioumtzis. I «due stretti» del titolo sono per alcuni i due corridoi del carcere, per altri due vicoli della città: forse Tsitsanis portò la scena fuori, perché suonava più epica.\n\nPerché è rimasto famoso\nPrima della canzone circolavano già in carcere versi improvvisati su di lui. Ma fu il testo di Tsitsanis, che non dice nulla di preciso, a fissare la leggenda, e il mistero fece il resto. Da un criminale sconosciuto, ucciso in una prigione, è nato uno dei personaggi più ricordati del rebetiko. Altri autori hanno poi ripreso la storia in nuove canzoni.",
+      "balvid": false
+    },
     {
       "id": "s_1795371413930",
       "offsets": {},
