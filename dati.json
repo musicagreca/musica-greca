@@ -1,8 +1,90 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-13T08:27:42.697Z",
+  "exportedAt": "2026-12-15T06:54:55.602Z",
   "homeImg": "https://raw.githubusercontent.com/musicagreca/musica-greca/main/images/Μία%20ακουαρέλα%20του%20Νίκου%20Μάθεση%20Τρελακια.jpg",
   "songs": [
+    {
+      "id": "s_1797317642041",
+      "offsets": {},
+      "executions": [
+        {
+          "who": "Πάνος Γαβαλάς, Ζωή Γαβαλά",
+          "year": "1961",
+          "note": "",
+          "link": "https://www.youtube.com/watch?v=g5pnX0kfuoY",
+          "vid": false
+        },
+        {
+          "who": "Στέλιος Καζαντζίδης, Βίκυ Μοσχολιού",
+          "year": "",
+          "note": "",
+          "link": "https://www.youtube.com/watch?v=CtZr2DsaJ4I",
+          "vid": false
+        }
+      ],
+      "date": "2026-12-15",
+      "tgr": "Φύγε κι άσε με",
+      "tit": "Fìghie ki àse me",
+      "alias": "Η χαριστική βολή",
+      "at": "Κώστας Βίρβος",
+      "am": "Πάνος Γαβαλάς, Τάσος Κουλούρης",
+      "yr": "1961",
+      "ar": "",
+      "lb": "",
+      "gn": "Laikà",
+      "zona": "",
+      "dr": "",
+      "bal": "",
+      "balgr": "",
+      "ll": "",
+      "li": "",
+      "ch": "REm                SOLm\nΦύγε κι άσε με ν' απομείνω μόνος μου\nREm                    SOLm\nΦύγε κι άσε με, να με λιώνει ο πόνος μου\nREm    RE#        FA    SOLm\nκαι μη νοιάζεσαι, τι θα γίνω στη ζωή\nREm  RE#   FA     SOLm\nφύγε κι άσε με, η καρδιά μου να καεί\n\nLA#       RE#           FA\nΣτη φτωχή καρδιά που σ' αγάπησε πολύ\nREm     DOm       REm\nδώσε μ' απονιά τη χαριστική βολή \nREm     DOm       REm\nδώσε μ' απονιά τη χαριστική βολή\nFA DOm REm\nα, α, α\n\nREm          SOLm\nΔίχως αφορμή θέλεις να χωρίσουμε\nREm           SOLm\nτην αγάπη μας θέλεις να τη σβήσουμε\nREm  RE#      FA       SOLm\nΌλα γκρέμισ' τα, αφού πια δε μ' αγαπάς\nREm  RE#   FA     SOLm\nφύγε κι άσε με, και για μένα μη ρωτάς\n\nLA#       RE#           FA\nΣτη φτωχή καρδιά που σ' αγάπησε πολύ\nREm     DOm       REm\nδώσε μ' απονιά τη χαριστική βολή \nREm     DOm       REm\nδώσε μ' απονιά τη χαριστική βολή \n\nREm            SOLm\nΓια χατίρι σου άσπρισα και γέρασα\nREm      SOLm\nτόσα βάσανα στη ζωή μου πέρασα\nREm  RE#      FA       SOLm\nΈλα, δώσε μου κι άλλη πίκρα για να πιω\nREm  RE#   FA        SOLm\nφύγε κι άσε με, να πεθάνω, να χαθώ\n\nLA#       RE#           FA\nΣτη φτωχή καρδιά που σ' αγάπησε πολύ\nREm     DOm       REm\nδώσε μ' απονιά τη χαριστική βολή \nREm     DOm       REm\nδώσε μ' απονιά τη χαριστική βολή",
+      "tr": "Fìghie ki àse me\n\nFíghie ki áse me n' apomíno mónos mu\nFíghie ki áse me, na me lióni o pónos mu\nkie mi niázese, ti tha ghíno sti zoí\nfíghie ki áse me, i kardiá mu na kaí\n\nSti ftochí kardiá pu s' agápise polí\ndóse m' aponiá ti charistikí volí \ndóse m' aponiá ti charistikí volí \na, a, a\n\nDíchos aformí thélis na chorísume\ntin agápi mas thélis na ti svísume\nÓla grémis' ta, afú pia de m' agapás\nfíghie ki áse me, kie ghia ména mi rotás\n\nSti ftochí kardiá pu s' agápise polí\ndóse m' aponiá ti charistikí volí\ndóse m' aponiá ti charistikí volí \n\nGhia chatíri su ásprisa kie ghiérasa\ntósa vásana sti zoí mu pérasa\nÉla, dóse mu ki álli píkra ghia na pio\nfíghie ki áse me, na petháno, na chathó\n\nSti ftochí kardiá pu s' agápise polí\ndóse m' aponiá ti charistikí volí \ndóse m' aponiá ti charistikí volí",
+      "ti": "Vattene e lasciami\n\nVattene e lasciami rimanere solo,\nvattene e lasciami, che il mio dolore mi consumi¹,\ne non preoccuparti di cosa sarà di me nella vita,\nvattene e lasciami, che il mio cuore bruci.\n\nAl povero cuore che ti ha amato tanto\ndài, senza pietà, il colpo di grazia² (2 volte)\nah, ah, ah\n\nSenza motivo vuoi che ci lasciamo,\nvuoi spegnere il nostro amore.\nDistruggi tutto, visto che ormai non mi ami,\nvattene e lasciami, e non chiedere di me.\n\nPer amor tuo sono incanutito e invecchiato³,\nho passato tanti tormenti nella vita.\nVieni, dammi ancora altro amaro da bere⁴,\nvattene e lasciami, che io muoia, che io mi perda.\n\nNote\n\nνα με λιώνει ο πόνος μου: letteralmente «che il mio dolore mi sciolga», cioè «mi consumi». È un modo di dire per una sofferenza che logora piano piano.\nχαριστική βολή: «colpo di grazia», il colpo che finisce chi è già ferito. Il titolo tra parentesi nel catalogo (Η χαριστική βολή) è questo.\nάσπρισα: letteralmente «sono diventato bianco», cioè i capelli sono diventati bianchi.\nπίκρα να πιω: «bere amarezza». L'amarezza è la sofferenza che si è costretti a ingoiare.",
+      "no": "",
+      "balvid": false
+    },
+    {
+      "id": "s_1797225375094",
+      "offsets": {},
+      "executions": [
+        {
+          "who": "Σωτηρία Μπέλλου",
+          "year": "1950",
+          "note": "",
+          "link": "https://www.youtube.com/watch?v=JOy81QBSisM",
+          "vid": false
+        },
+        {
+          "who": "Πρόδρομος Τσαουσάκης",
+          "year": "1950",
+          "note": "",
+          "link": "https://www.youtube.com/watch?v=Pei3CxYk9rc",
+          "vid": false
+        }
+      ],
+      "date": "2026-12-14",
+      "tgr": "Άσε με, άσε με",
+      "tit": "Áse me, áse me",
+      "alias": "",
+      "at": "Κώστας Μάνεσης",
+      "am": "Γιάννης Παπαϊωάννου",
+      "yr": "1950",
+      "ar": "",
+      "lb": "",
+      "gn": "",
+      "zona": "",
+      "dr": "",
+      "bal": "",
+      "balgr": "",
+      "ll": "",
+      "li": "",
+      "ch": "LAm       REm   SOL            SOLm       LAm\nΔε θέλεις να με παντρευτείς, η φτώχεια σε φοβίζει\n\nRE SOL DOm    RE  DOm           SOLm  LAm\nμα έχω προίκα την τιμή, που πιο πολλά αξί--ίζει\n\nREm  DO  SOLm     LAm   REm\nΆσε με, άσε με, να σε λησμονήσω\n\nREm  DO  SOLm     LAm\nάσε με, άσε με, μόνη μου να ζήσω\n\nLAm    REm SOL               SOLm          LAm\nΘέλεις να πάρεις πλούσια, με σπίτια και με φράγκα\n\nRE SOL    DOm  RE     DOm     SOLm LAm\nμ' έκανες πέρα επειδή κοιμάμαι σε παράγκα\n\nREm  DO  SOLm     LAm   REm\nΆσε με, άσε με, να σε λησμονήσω\n\nREm  DO  SOLm     LAm\nάσε με, άσε με, μόνη μου να ζήσω\n\nRE SOL   DOm     RE      DOm SOLm  LAm\nΤο χρήμα λες πως κυβερνά την εποχή ετούτη\n\nRE    SOL    DOm RE    DOm SOLm       LAm\nδιώξε εμένα τη φτωχιά κι αγκάλιασε τα πλούτη\n\nREm  DO  SOLm     LAm   REm\nΆσε με, άσε με, να σε λησμονήσω\n\nREm  DO  SOLm     LAm\nάσε με, άσε με, μόνη μου να ζήσω",
+      "tr": "Áse me, áse me\n\nDe thélis na me pandreftís, i ftóchia se fovízi\nma écho príka tin timí, pu pio polá aksí-ízi\n\nÁse me, áse me, na se lismonísо\náse me, áse me, móni mu na zíso\n\nThélis na páris plúsia, me spítia kie me fránga\nm' ékanes péra epidí kimáme se paránga\n\nÁse me, áse me, na se lismonísо\náse me, áse me, móni mu na zíso\n\nTo chríma les pos kiverná tin epochí etúti\ndiókse eména ti ftochiá ki angáliase ta plúti\n\nÁse me, áse me, na se lismonísо\náse me, áse me, móni mu na zíso",
+      "ti": "Lasciami, lasciami,\n\nNon vuoi sposarmi, la povertà ti fa paura,\nma io ho una dote: l'onore, che vale molto di più.\n\nLasciami, lasciami, che io ti dimentichi,\nlasciami, lasciami, che io viva da sola.\n\nVuoi prenderne una ricca, con case e soldi¹,\nmi hai messa da parte perché dormo in una baracca².\n\nLasciami, lasciami, che io ti dimentichi,\nlasciami, lasciami, che io viva da sola.\n\nDici che il denaro comanda in questa epoca:\nscaccia me, la povera, e abbraccia le ricchezze.\n\nLasciami, lasciami, che io ti dimentichi,\nlasciami, lasciami, che io viva da sola.\n\nNote\n\nφράγκα: letteralmente «franchi». Nel greco di una volta è diventato un modo popolare per dire «soldi».\nπαράγκα: baracca di lamiera o legno, la casa precaria dei più poveri, in particolare dei profughi arrivati dall'Asia Minore nei quartieri popolari.\nπροίκα / τιμή: la dote (προίκα) era ciò che una ragazza portava al matrimonio. Qui la cantante dice che la sua dote è l'onore (τιμή), cioè la rispettabilità.\nΆσε με να σε λησμονήσω: «lasciami in pace, così che io possa dimenticarti».\nαξί--ίζει: «vale». Le sillabe sono allungate nel canto.",
+      "no": "",
+      "balvid": false
+    },
     {
       "id": "s_1796406655487",
       "offsets": {},
@@ -41,7 +123,7 @@
       "ch": "RE          LA           RE            LA      RE\nΣτα Τρίκαλα, στα δυο στενά, σκοτώσανε τον Σακαβλιά\n RE        LA       RE         LA              RE\nΣκοτώσανε τον Σακαβλιά, στα Τρίκαλα, στα δυο στενά\n\nRE          LA           RE            LA      RE\nΤέτοιο ντερβίσικο παιδί το κλαίμε όλοι μας μαζί\n RE        LA       RE         LA              RE\nΤο κλαίμε όλοι μας μαζί τέτοιο ντερβίσικο παιδί\n\nRE          LA           RE            LA      RE\nΔεν τον ξεχνάμε βρε παιδιά, τον φίλο μας τον Σακαβλιά\n RE        LA       RE         LA              RE\nΤον φίλο μας τον Σακαβλιά, δεν τον ξεχνάμε βρε παιδιά",
       "tr": "O Sarkafliás\n\nSta Tríkala, sta dio stená, skotósane ton Sakavliá\nSkotósane ton Sakavliá, sta Tríkala, sta dio stená\n\nTétio dervísiko pedí to kléme óli mas mazí\nTo kléme óli mas mazí tétio dervísiko pedí\n\nDen ton ksechnáme vre pediá, ton fílo mas ton Sakavliá\nTon fílo mas ton Sakavliá, den ton ksechnáme vre pediá",
       "ti": "Sarkafliás\n\nA Trikala, nei due stretti¹, hanno ucciso Sakavlias²\nHanno ucciso Sakavlias, a Trikala, nei due stretti\n\nUn ragazzo così, un vero «dervisikos»³, lo piangiamo tutti insieme\nLo piangiamo tutti insieme, un ragazzo così, un vero «dervisikos»\n\nNon lo dimentichiamo, ragazzi⁴, il nostro amico Sakavlias\nIl nostro amico Sakavlias, non lo dimentichiamo, ragazzi\n\nNote\n\nNei due stretti (στα δυο στενά): il luogo esatto non è certo. Secondo una testimonianza sono i due stretti corridoi del cortile del carcere di Trikala, e non due vie della città.\nSakavlias (Σακαβλιάς): figura della malavita ateniese, detto anche «Sakaflias». Secondo la tradizione fu ucciso in carcere a Trikala negli anni Venti. Il nome, la data e le circostanze variano da fonte a fonte.\nΝτερβίσικο (dervísiko): dal «derviscio», in gergo malavitoso indica un uomo fiero e coraggioso, che vive secondo un proprio codice d'onore, fuori dalle convenzioni.\nΒρε παιδιά: esclamazione affettuosa rivolta ai compagni, come «ragazzi, su».",
-      "no": "Sakavliàs (scritto anche Σακαφλιάς, Σακαβλιάς, Σαρκαφλιάς) era Γεώργιος Χαραλάμπους, un piccolo malvivente di Atene e del Pireo. Fu ucciso il 5 febbraio 1927 nel carcere di Trikala da un altro detenuto, Αντώνιος Κουρουμπής detto Αντωνίτσης: la notizia uscì il giorno dopo sul giornale locale «Θάρρος». Secondo il racconto di Μπαγιαντέρας, i «due vicoli» della canzone erano i corridoi fra le celle.\n\nTsitsanis, nato a Trikala nel 1915, incise la canzone nel 1939 per la His Master's Voice, con Στράτος Παγιουμτζής alla voce. Nel 1960 la reincise con Γρηγόρης Μπιθικώτσης. Μιχάλης Γενίτσαρης registrò invece un canto anonimo dei bassifondi su Sakavliàs, più antico.\n\nVedi anche «Η καρότσα» (1964), di Απόστολος Καλδάρας, anche lui di Trikala, cantata da Μπιθικώτσης: un omaggio a questa canzone.\n\nVedi l'approfondimento «Ο Σακαφλιάς: il delitto «στα δυο στενά» di Trikala».",
+      "no": "Sakavliàs (scritto anche Σακαφλιάς, Σακαβλιάς, Σαρκαφλιάς) era Γεώργιος Χαραλάμπους, un piccolo malvivente di Atene e del Pireo. Fu ucciso il 5 febbraio 1927 nel carcere di Trikala da un altro detenuto, Αντώνιος Κουρουμπής detto Αντωνίτσης: la notizia uscì il giorno dopo sul giornale locale «Θάρρος». Secondo il racconto di Μπαγιαντέρας, i «due vicoli» della canzone erano i corridoi fra le celle.\n\nTsitsanis, nato a Trikala nel 1915, incise la canzone nel 1939 per la His Master's Voice, con Στράτος Παγιουμτζής alla voce. Nel 1960 la reincise con Γρηγόρης Μπιθικώτσης. Μιχάλης Γενίτσαρης registrò invece un canto anonimo dei bassifondi su Sakavliàs.\n\nSullo stesso personaggio: «Είμαι ο γιος του Σακαφλιά» (1963), di Δημήτρης Ευσταθίου e Κ. Ψυχογιού, cantata da Πρόδρομος Τσαουσάκης e Ρένα Ντάλμα; e «Η καρότσα» (1964), di Απόστολος Καλδάρας, anche lui di Trikala, cantata da Μπιθικώτσης.\n\nVedi l'approfondimento «Ο Σακαφλιάς: il delitto «στα δυο στενά» di Trikala».",
       "balvid": false
     },
     {
@@ -21098,6 +21180,37 @@
         "ar"
       ],
       "instr": "voce (tenore)"
+    },
+    {
+      "id": "p_1797316564708",
+      "name": "Τάσος Κουλούρης",
+      "nameit": "Tásos Kouloúris",
+      "born": "Πολιχνίτος, sull'isola di Lesbo",
+      "died": "estate 1999, Atene",
+      "bio": "Τάσος (Αναστάσιος) Κουλούρης\n\nNato a Πολιχνίτος, a Lesbo, da una famiglia originaria dell'Asia Minore, il suo strumento principale era il violino, ma suonava con disinvoltura anche santouri, basso e percussioni.¹ Durante la guerra civile si trasferì ad Atene e si stabilì a Περιστέρι. Cominciò a suonare il violino al locale «Κουνέλια» di Χαϊδάρι, dove fu aiutato da Στελλάκης Περπινιάδης. Nel 1955 incise le prime canzoni per la Columbia, in stile isolano.¹\n\nNegli anni '50 suonò con Μπιθικώτσης e Ζαμπέτας, con Καίτη Γκρέυ e Πόλυ Πάνου, con Μητσάκης, e nel 1959 con Καζαντζίδης e Μαρινέλλα.¹ Dal 1960 cominciò una collaborazione di quasi dieci anni con il cantante Πάνος Γαβαλάς, per il quale scrisse insieme a lui molte delle canzoni più famose: «Φύγε κι άσε με», «Εγώ είμαι ένα παλιόπαιδο», «Μακριά μου να φύγεις», «Γύρισα, γύρισα», «Θα πεθάνω μάνα». Per quasi tutte il testo è di Κώστας Βίρβος.¹ ² ³\n\nCome violinista suonò in molte incisioni di Καλδάρας, Καραπατάκης e Μανώλης Αγγελόπουλος; più tardi suonò il basso con Βασίλης Τσιτσάνης.¹ Nel 1979 partecipò alla registrazione dei canti tradizionali di Mitilene.¹ Morì ad Atene nell'estate del 1999, senza il riconoscimento che avrebbe meritato.¹",
+      "link": "",
+      "listen": "",
+      "photo": "https://musicagreca.github.io/musica-greca/images/koulouris.jpg",
+      "roles": [
+        "am",
+        "ar"
+      ],
+      "instr": "violino, santouri, basso e percussioni"
+    },
+    {
+      "id": "p_1797317368761",
+      "name": "Ζωή Γαβαλά",
+      "nameit": "Zoí Gavalá",
+      "born": "sconosciuto",
+      "died": "sconosciuto",
+      "bio": "Alias: Ζωή Παναγιώτου (nome d'arte), Ζωή Παναγιώτη, Ζωή Μουστάκη (nome da nubile)\n\nNata Ζωή Μουστάκη, fu la moglie del cantante e compositore Πάνος Γαβαλάς. Quando cantava con il marito usava il nome d'arte Ζωή Παναγιώτου¹. Con questo nome è la seconda voce nella prima esecuzione di «Φύγε κι άσε με». Non abbiamo trovato altre notizie sulla sua vita.\n\nDiscogs, scheda «Ζωή Παναγιώτου» (https://www.discogs.com/artist/2523917)",
+      "link": "",
+      "listen": "",
+      "photo": "https://musicagreca.github.io/musica-greca/images/gavala.jpg",
+      "roles": [
+        "ar"
+      ],
+      "instr": "voce"
     }
   ]
 }
